@@ -1,0 +1,11 @@
+hours,sleep,marks,attendance,study_type,internet,result
+2,5,40,60,online,poor,0
+3,6,,70,offline,good,0
+5,7,65,80,online,good,1
+1,4,30,50,offline,poor,0
+6,8,80,90,online,good,1
+4,6,60,75,offline,good,1
+2,5,,65,online,poor,0
+7,9,85,95,online,good,1
+3,6,55,70,offline,poor,0
+6,7,75,85,online,,1
